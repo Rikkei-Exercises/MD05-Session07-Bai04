@@ -1,0 +1,10 @@
+.gradle/
+.git/
+.idea/
+.vscode/
+gradle/
+src/
+build/classes/
+build/generated/
+build/resources/
+build/tmp/
